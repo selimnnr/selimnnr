@@ -1,8 +1,8 @@
 {
   "board": [
+    "X",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
@@ -16,5 +16,7 @@
     "bot": 0,
     "draw": 0
   },
-  "history": []
+  "history": [
+    "@selimnnr played 1, bot replied 3"
+  ]
 }
