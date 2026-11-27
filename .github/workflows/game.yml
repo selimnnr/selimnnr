@@ -1,0 +1,62 @@
+name: Tic-Tac-Toe
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# Process moves one at a time so concurrent players never clobber the board.
+concurrency:
+  group: tic-tac-toe
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Apply move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: python game/ttt.py play "$ISSUE_TITLE" "$ISSUE_USER"
+
+      - name: Commit board
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md game/state.json
+          if git diff --cached --quiet; then
+            echo "No board change."
+          else
+            git commit -m "game: move by @${ISSUE_USER}"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+      - name: Reply and close issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if [ ! -f game/.message.md ]; then
+            echo "Something went wrong while processing this move. Please try again." > game/.message.md
+          fi
+          printf '\n[Back to the board](https://github.com/%s#tic-tac-toe)\n' "${GITHUB_REPOSITORY_OWNER}" >> game/.message.md
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$(cat game/.message.md)"

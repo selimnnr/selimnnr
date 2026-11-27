@@ -112,6 +112,38 @@
 
 ---
 
+### Tic-Tac-Toe
+
+<p align="center"><sub>Play against a minimax bot. Each click opens a pre-filled issue, and a GitHub Actions workflow plays the bot's reply and updates this board.</sub></p>
+
+<!-- TTT:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C0&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 1" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C1&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 2" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C2&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 3" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C3&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 4" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C4&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 5" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C5&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 6" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C6&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 7" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C7&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 8" /></a></td>
+      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C8&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 9" /></a></td>
+    </tr>
+  </table>
+  <p>Your move: click an empty cell. You play <strong>X</strong>.</p>
+  <p><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cnew&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="https://img.shields.io/badge/New_game-0d1117?style=for-the-badge&logoColor=white" alt="New game" /></a></p>
+  <p><sub>Players <strong>0</strong> &middot; Bot <strong>0</strong> &middot; Draws <strong>0</strong></sub></p>
+  <p><sub>No moves yet. Be the first!</sub></p>
+</div>
+<!-- TTT:END -->
+
+---
+
 ### Contribution Graph
 
 <p align="center">
