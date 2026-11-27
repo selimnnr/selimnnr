@@ -1,14 +1,14 @@
 {
   "board": [
     "X",
-    "",
+    "O",
     "O",
     "",
     "",
     "O",
     "X",
     "",
-    ""
+    "X"
   ],
   "status": "playing",
   "stats": {
@@ -17,6 +17,7 @@
     "draw": 0
   },
   "history": [
+    "@selimnnr played 9, bot replied 2",
     "@selimnnr played 7, bot replied 6",
     "@selimnnr played 1, bot replied 3"
   ]
