@@ -5,8 +5,8 @@
     "O",
     "",
     "",
-    "",
-    "",
+    "O",
+    "X",
     "",
     ""
   ],
@@ -17,6 +17,7 @@
     "draw": 0
   },
   "history": [
+    "@selimnnr played 7, bot replied 6",
     "@selimnnr played 1, bot replied 3"
   ]
 }
