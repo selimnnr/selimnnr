@@ -4,19 +4,20 @@
     "O",
     "O",
     "",
-    "",
+    "X",
     "O",
     "X",
     "",
     "X"
   ],
-  "status": "playing",
+  "status": "X",
   "stats": {
-    "human": 0,
+    "human": 1,
     "bot": 0,
     "draw": 0
   },
   "history": [
+    "@selimnnr played 5",
     "@selimnnr played 9, bot replied 2",
     "@selimnnr played 7, bot replied 6",
     "@selimnnr played 1, bot replied 3"

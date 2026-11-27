@@ -125,20 +125,21 @@
       <td align="center"><img src="game/assets/o.svg" width="56" height="56" alt="O" /></td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C3&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 4" /></a></td>
-      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C4&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 5" /></a></td>
+      <td align="center"><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 4" /></td>
+      <td align="center"><img src="game/assets/x.svg" width="56" height="56" alt="X" /></td>
       <td align="center"><img src="game/assets/o.svg" width="56" height="56" alt="O" /></td>
     </tr>
     <tr>
       <td align="center"><img src="game/assets/x.svg" width="56" height="56" alt="X" /></td>
-      <td align="center"><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cmove%7C7&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 8" /></a></td>
+      <td align="center"><img src="game/assets/empty.svg" width="56" height="56" alt="Cell 8" /></td>
       <td align="center"><img src="game/assets/x.svg" width="56" height="56" alt="X" /></td>
     </tr>
   </table>
-  <p>Your move: click an empty cell. You play <strong>X</strong>.</p>
+  <p><strong>You won!</strong></p>
   <p><a href="https://github.com/selimnnr/selimnnr/issues/new?title=ttt%7Cnew&body=Just%20click%20%2A%2ASubmit%20new%20issue%2A%2A.%20The%20board%20updates%20in%20about%2030%20seconds."><img src="https://img.shields.io/badge/New_game-0d1117?style=for-the-badge&logoColor=white" alt="New game" /></a></p>
-  <p><sub>Players <strong>0</strong> &middot; Bot <strong>0</strong> &middot; Draws <strong>0</strong></sub></p>
-  <p><sub>@selimnnr played 9, bot replied 2<br />
+  <p><sub>Players <strong>1</strong> &middot; Bot <strong>0</strong> &middot; Draws <strong>0</strong></sub></p>
+  <p><sub>@selimnnr played 5<br />
+  @selimnnr played 9, bot replied 2<br />
   @selimnnr played 7, bot replied 6<br />
   @selimnnr played 1, bot replied 3</sub></p>
 </div>
